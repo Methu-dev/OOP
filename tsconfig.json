@@ -1,0 +1,23 @@
+{
+  "compilerOptions": {
+    "rootDir": "./src",
+    "outDir": "./dist",
+
+    "module": "CommonJS",
+    "target": "ES2017",
+    "moduleResolution": "Node",
+
+    "esModuleInterop": true,
+    "strict": false,
+
+    "sourceMap": true,
+    "declaration": false,
+    "declarationMap": false,
+
+    "verbatimModuleSyntax": false,
+    "isolatedModules": false,
+
+    "skipLibCheck": true
+  },
+  "include": ["src"]
+}
